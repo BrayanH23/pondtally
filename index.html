@@ -12,8 +12,8 @@
   <link rel="icon" href="./icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="./apple-touch-icon.png">
   <meta name="apple-mobile-web-app-title" content="PondTally">
-  <script type="module" crossorigin src="./assets/index-6ML4WQBT.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DVykwSS5.css">
+  <script type="module" crossorigin src="./assets/index-BGzKkzEY.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BK0cqurl.css">
 </head>
 <body>
   <main id="welcome-view" class="welcome-view" hidden aria-labelledby="welcome-title">
@@ -215,6 +215,7 @@
             <label class="plan-field-amount">Amount (CAD)<input id="plan-amount" type="text" inputmode="decimal" maxlength="14" placeholder="0.00" required></label>
             <label class="plan-field-date">First date<input id="plan-date" type="date" min="0001-01-01" max="9999-12-31" required></label>
             <label class="plan-field-cadence">Repeats<select id="plan-cadence"><option>Monthly</option><option>Every 2 weeks</option></select></label>
+            <label class="plan-autopay-option"><input type="checkbox" id="plan-autopay"> Auto-record direct bank payment when due <small>Starts today. Don’t use for credit-card charges or amounts already recorded elsewhere.</small></label>
             <button type="submit" class="primary">Save recurring item</button>
           </form>
         </details>
@@ -223,7 +224,7 @@
         </details>
         <details id="plan-recorded-help" class="plan-help" hidden>
           <summary>Avoid counting twice</summary>
-          <p>Use <strong>Mark paid</strong> to record a bill you paid outside your cards. If it’s already in your spending, including an imported card charge, choose <strong>Already recorded</strong> instead. PondTally doesn’t send payments.</p>
+          <p>Use <strong>Mark paid</strong> for a one-off update, or enable <strong>Auto-pay</strong> under Manage schedules for direct bank withdrawals. Auto-pay assumes the scheduled amount was paid when due and records it when you open PondTally. It does not verify the withdrawal. If it’s already in your spending, including an imported card charge, choose <strong>Already recorded</strong> instead. PondTally doesn’t send payments.</p>
         </details>
         <p id="plan-status" class="feedback" role="status" aria-live="polite"></p>
       </section>
