@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; worker-src 'self' blob:; connect-src 'self' https://www.wikidata.org; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fafbf9">
+  <meta name="description" content="PondTally is a private monthly money review with on-device statement imports and Excel reports.">
+  <title>PondTally</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="PondTally">
+  <script type="module" crossorigin src="./assets/index-DEwyj3A4.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BXNSsweo.css">
+</head>
+<body>
+  <main id="welcome-view" class="welcome-view" hidden aria-labelledby="welcome-title">
+    <div class="welcome-layout">
+      <div class="welcome-copy">
+        <div class="wordmark"><img class="brand-icon" src="./icon.svg" width="32" height="32" alt="">PondTally</div>
+        <p class="welcome-kicker">Private, on-device budgeting</p>
+        <h1 id="welcome-title" tabindex="-1">Make every month <span>add up.</span></h1>
+        <p class="welcome-summary">See where your money went and what’s left. No bank connection required.</p>
+        <div class="welcome-actions">
+          <button id="welcome-open" type="button" class="primary">Open dashboard</button>
+          <button id="welcome-demo" type="button">Try a fictional statement</button>
+        </div>
+      </div>
+      <div class="welcome-scene" aria-hidden="true">
+        <svg class="welcome-scene-svg" viewBox="0 0 740 640" preserveAspectRatio="xMidYMid slice" focusable="false" aria-hidden="true">
+          <defs>
+            <radialGradient id="wake-water" cx=".54" cy=".34" r=".78"><stop stop-color="#edf4df"/><stop offset=".53" stop-color="#c2d9be"/><stop offset="1" stop-color="#92b4a1"/></radialGradient>
+            <radialGradient id="wake-haze"><stop stop-color="#fffce3" stop-opacity=".88"/><stop offset="1" stop-color="#fffce3" stop-opacity="0"/></radialGradient>
+            <linearGradient id="wake-leaf" x1="0" y1="0" x2=".82" y2="1"><stop stop-color="#b8d8a5"/><stop offset=".44" stop-color="#8ab990"/><stop offset="1" stop-color="#578769"/></linearGradient>
+            <radialGradient id="wake-shadow"><stop stop-color="#375f50" stop-opacity=".47"/><stop offset="1" stop-color="#375f50" stop-opacity="0"/></radialGradient>
+            <path id="wake-pad-shape" d="M476 348c-24-24-63-35-107-33-83 4-150 43-149 80 1 36 72 57 155 48 88-9 150-40 148-73-1-11-8-23-19-31l-92 41Z"/>
+          </defs>
+          <rect class="wake-water" width="740" height="640" fill="url(#wake-water)"/>
+          <ellipse class="wake-light" cx="432" cy="168" rx="350" ry="202" fill="url(#wake-haze)"/>
+          <path d="M-30 600c170-101 310-121 507-84 111 21 196 16 287-20v152H-30Z" fill="#70a795" opacity=".15"/>
+          <g fill="none" stroke="#e0f0d8" stroke-width="1.6" opacity=".64">
+            <path d="M-10 176c104 9 189 12 280-10m241 25c84 20 191 18 241 2M38 479c61-15 115-18 169-10m319 51c68-14 127-17 203-4"/>
+            <path d="M110 239c68-10 120-12 164-7m246 8c59-9 133-8 210 1M120 562c48-9 110-9 159 0m144-41c44 6 75 6 122 0" opacity=".55"/>
+          </g>
+          <g fill="none" stroke="#e5f4e4" stroke-width="2">
+            <ellipse class="wake-ripple wake-ripple-one" cx="369" cy="394" rx="164" ry="37"/>
+            <ellipse class="wake-ripple wake-ripple-two" cx="369" cy="394" rx="209" ry="54"/>
+            <ellipse class="wake-ripple wake-ripple-three" cx="369" cy="394" rx="246" ry="70"/>
+          </g>
+          <ellipse cx="372" cy="431" rx="169" ry="47" fill="url(#wake-shadow)"/>
+          <g class="wake-left-plant">
+            <path d="M194 350c-13-14-43-21-72-16-52 8-69 29-58 44 10 16 52 19 90 11 42-8 65-25 56-39l-48 10Z" fill="#91bba0"/>
+            <path d="M64 379c24 12 64 12 111-2" stroke="#d8e9c9" stroke-opacity=".65" fill="none" stroke-width="1.5"/>
+          </g>
+          <g class="wake-right-plant">
+            <path d="M682 339c-11-11-32-17-56-15-37 3-62 17-61 29 3 15 36 17 66 15 32-3 58-14 61-23l-33 3Z" fill="#9ac2a7"/>
+            <path d="M572 358c22 8 57 6 88-2" stroke="#deedcb" stroke-opacity=".65" fill="none" stroke-width="1.4"/>
+          </g>
+          <g class="wake-main-pad">
+            <use href="#wake-pad-shape" x="0" y="6" fill="#527d63"/>
+            <use href="#wake-pad-shape" fill="url(#wake-leaf)" stroke="#81a98b" stroke-width="1.8"/>
+            <path d="M229 407c30 27 96 34 164 24 44-6 89-18 115-42m-97-9c-55 6-110 15-166 36m166-36c-29 11-61 29-84 49m84-49c9 8 21 22 25 33m-25-33c-61-9-109-9-164 4" fill="none" stroke="#dcecc2" stroke-width="1.4" stroke-opacity=".45" stroke-linecap="round"/>
+            <ellipse cx="371" cy="383" rx="108" ry="31" fill="url(#wake-shadow)"/>
+            <image class="wake-frog" href="./noah-avatar.png" x="293" y="242" width="150" height="150"/>
+          </g>
+          <g class="wake-glints" fill="#fffdeb">
+            <circle cx="159" cy="221" r="2.8"/><circle cx="289" cy="182" r="1.9"/><circle cx="528" cy="212" r="2.5"/><circle cx="607" cy="246" r="2.7"/><circle cx="495" cy="443" r="1.9"/>
+          </g>
+          <path d="M738 635c-27-20-54-22-78-67m27 53c-44-14-58-41-60-70m91 73c-12-38 0-61 11-85M22 630c21-22 37-61 42-109m-28 100c24-23 48-36 83-40m-89 54c-3-25-14-43-34-56" fill="none" stroke="#669480" stroke-opacity=".53" stroke-width="3.2" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </div>
+  </main>
+  <main id="vault-gate" class="vault-gate" hidden>
+    <section class="panel" aria-labelledby="vault-unlock-title">
+      <img src="./icon.svg" width="40" height="40" alt="">
+      <h1 id="vault-unlock-title">Unlock PondTally</h1>
+      <p class="muted">Your records are encrypted in this browser. Your passphrase stays on this device.</p>
+      <form id="vault-unlock-form" method="post">
+        <label>Device passphrase<input id="vault-unlock-password" type="password" autocomplete="current-password" maxlength="512" required></label>
+        <button type="submit" class="primary">Unlock</button>
+      </form>
+      <p id="vault-unlock-message" class="feedback" role="status" aria-live="polite"></p>
+      <p class="muted">There’s no passphrase reset. Keep a separate encrypted backup in case you lose access.</p>
+    </section>
+  </main>
+  <main id="app-main" hidden>
+    <header class="masthead">
+      <a class="wordmark" href="./" aria-label="PondTally home"><img class="brand-icon" src="./icon.svg" width="32" height="32" alt="">PondTally</a>
+      <span class="private"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="6" y="10" width="12" height="10" rx="2"/><path d="M9 10V7a3 3 0 0 1 6 0v3"/></svg>On-device</span>
+    </header>
+    <div class="page-title global-title">
+      <div><p class="eyebrow">PERSONAL FINANCE</p><h1 id="page-name">Monthly overview</h1></div>
+      <label class="period"><span>Calendar month</span><input id="month" type="month" required></label>
+    </div>
+    <p id="storage-warning" class="feedback" role="alert" hidden></p>
+    <nav class="tab-nav" aria-label="PondTally sections">
+      <a href="#overview" data-tab="overview" aria-current="page"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="14" y="4" width="6" height="7" rx="1"/><rect x="4" y="14" width="7" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></svg><span>Overview</span></a>
+      <a href="#plan" data-tab="plan"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="6" width="16" height="14" rx="2"/><path d="M8 4v4m8-4v4M4 11h16m-11 4h2m3 0h2"/></svg><span>Plan</span></a>
+      <a href="#statements" data-tab="statements"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 3h7l4 4v14H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/><path d="M14 3v5h4M8 12h7M8 16h7"/></svg><span>Statements</span></a>
+      <a href="#transactions" data-tab="transactions"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6h.1M4 12h.1M4 18h.1"/></svg><span>Transactions</span></a>
+      <a href="#insights" data-tab="insights"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 18V7m0 11h16M7 14l4-5 3 3 5-6m-4 0h4v4"/></svg><span>Insights</span></a>
+      <a href="#reports" data-tab="reports"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></svg><span>Reports</span></a>
+    </nav>
+    <section data-page="overview" aria-label="Overview">
+    <section class="balance" id="balance" aria-labelledby="balance-label">
+      <div class="balance-main">
+        <div>
+          <div class="balance-label-line"><h2 id="balance-label">Monthly surplus</h2><a id="balance-close-state" href="#insights/close" data-state="open">Recorded so far</a></div>
+          <strong id="net">—</strong>
+        </div>
+        <span class="currency">CAD</span>
+        <p id="balance-note">Enter take-home income to see what’s left after spending.</p>
+      </div>
+      <dl class="balance-breakdown">
+        <div><dt>Take-home income</dt><dd id="income-total">—</dd></div>
+        <div><dt>Manual expenses</dt><dd id="fixed-total">—</dd></div>
+        <div><dt>Net card spending</dt><dd id="spent">—</dd></div>
+      </dl>
+    </section>
+      <div class="insight-grid">
+      <section class="panel spending" aria-labelledby="spending-title">
+        <div class="panel-heading"><div><p class="section-kicker">REVIEW</p><h2 id="spending-title">Spending by category</h2></div><span class="panel-glyph" aria-hidden="true">◒</span></div><p id="insight" class="muted"></p><div id="categories"></div>
+      </section>
+      <section class="panel budget-panel" aria-labelledby="limits-title">
+        <div class="panel-heading"><div><p class="section-kicker">PLAN</p><h2 id="limits-title">Spending limits</h2></div><span class="panel-glyph" aria-hidden="true">◎</span></div>
+        <p id="budget-summary" class="muted"></p>
+        <div id="budget-rows"></div>
+        <details id="budget-editor"><summary>Edit monthly limits</summary>
+          <form id="budget-form">
+            <label>Category<select id="budget-category"></select></label>
+            <label>Limit (CAD)<input id="budget-value" type="text" inputmode="decimal" maxlength="14" placeholder="0.00"></label>
+            <button type="submit" class="primary">Save limit</button>
+          </form>
+          <div class="button-group"><button id="remove-budget" class="text-button" type="button">Remove selected limit</button><button id="copy-budgets" class="text-button" type="button">Copy from last month</button></div>
+          <p class="muted">Limits compare net card spending only. Manual expenses are not included.</p>
+          <p id="budget-status" class="feedback" role="status" aria-live="polite"></p>
+        </details>
+      </section>
+      </div>
+        <section id="movement-panel" class="panel movement-panel" aria-labelledby="movement-title" hidden>
+        <div class="panel-heading"><div><p id="movement-period" class="section-kicker"></p><h2 id="movement-title">What changed?</h2></div>
+          <span class="panel-glyph movement-glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h4l3-5 3 10 2-5h4"/></svg></span>
+        </div>
+        <p id="movement-note" class="movement-note"></p>
+        <dl id="movement-metrics" class="movement-metrics"></dl>
+        <div id="movement-drivers"></div>
+      </section>
+    <section class="panel history-panel" aria-labelledby="history-title">
+        <div class="panel-heading"><div><p class="section-kicker">TRENDS</p><h2 id="history-title">Six-month snapshot</h2></div><span class="panel-glyph" aria-hidden="true">⌁</span></div>
+        <p class="muted">Card and manual spending so far. Partial months reflect only what you’ve entered.</p>
+        <div class="history-legend"><span>Month</span><span>Spending</span><span>Surplus</span></div>
+        <div id="history-rows"></div>
+        <section class="recurring-shelf" aria-labelledby="recurring-title">
+          <h3 id="recurring-title">Possible recurring charges</h3>
+          <p class="muted">Suggestions need three similar monthly charges. They’re not added to your spending.</p>
+          <div id="recurring-rows"></div>
+        </section>
+      </section>
+      <details class="panel close-guide" id="close-guide">
+        <summary>Closeout checklist</summary>
+        <div class="tool-body">
+          <p class="muted">A quick check of what’s saved here. Your bank may have activity you haven’t entered yet.</p>
+          <ul id="close-steps"></ul>
+          <p class="noah-note"><strong>Tip from Noah:</strong> If a charge is missing from this month, check when it posted.</p>
+        </div>
+      </details>
+      <details class="panel" id="month-tools"><summary>Income &amp; expenses</summary>
+        <div class="tool-body"><label class="income-field">Take-home income<input id="income" type="text" inputmode="decimal" maxlength="14" placeholder="0.00" aria-describedby="income-hint"><small id="income-hint" class="amount-hint"></small></label>
+          <p class="muted">Add expenses paid outside your cards so they aren’t counted twice.</p><div id="bills"></div>
+          <div class="button-group"><button id="addBill" type="button">Add expense</button><button id="copyBills" type="button">Copy last month’s expenses</button></div>
+        </div>
+      </details>
+    </section>
+    <section data-page="plan" aria-label="Monthly plan" hidden>
+      <section class="panel plan-hero" aria-labelledby="forecast-title">
+        <div class="plan-card-heading">
+          <div><p class="section-kicker">MONTHLY FORECAST</p><h2 id="forecast-title">Projected left this month</h2></div>
+          <span class="plan-glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 18h16M7 15v-3m5 3V9m5 6V6"/></svg></span>
+        </div>
+        <output id="plan-projected" class="plan-figure" aria-live="polite">—</output>
+        <p id="plan-explanation" class="plan-caption"></p>
+        <dl class="plan-metrics">
+          <div><dt>Expected pay</dt><dd id="plan-incoming"></dd></div>
+          <div><dt>Bills still to count</dt><dd id="plan-outgoing"></dd></div>
+        </dl>
+        <details id="plan-reserve-panel" class="plan-reserve-panel">
+          <summary>Set aside savings</summary>
+          <form id="plan-reserve-form">
+            <label>Set aside this month (CAD)<input id="plan-reserve" type="text" inputmode="decimal" maxlength="14" placeholder="0.00" aria-describedby="plan-reserve-hint"></label>
+            <button type="submit">Save reserve</button>
+          </form>
+          <p id="plan-reserve-hint">Planning only. This doesn’t change recorded spending.</p>
+          <dl class="plan-reserve-result"><dt id="plan-reserve-label">Left after savings</dt><dd><output id="plan-after-reserve" aria-labelledby="plan-reserve-label" aria-live="polite">—</output></dd></dl>
+          <p id="plan-reserve-status" class="feedback" role="status" aria-live="polite"></p>
+        </details>
+        <details class="plan-help">
+          <summary>How the estimate works</summary>
+          <p>Income entered plus expected pay, minus recorded spending and bills not yet recorded. It isn’t your bank balance and excludes future everyday spending.</p>
+        </details>
+      </section>
+      <section class="panel plan-agenda" aria-labelledby="agenda-title">
+        <div class="plan-card-heading">
+          <div><p class="section-kicker">SCHEDULE</p><h2 id="agenda-title">Bills, subscriptions &amp; pay</h2></div>
+          <span class="plan-glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4.5" y="6" width="15" height="14" rx="2.5"/><path d="M8 4.5v3m8-3v3M5 10.5h14"/></svg></span>
+        </div>
+        <div id="plan-rows"></div>
+        <details id="plan-editor">
+          <summary><span class="plan-plus" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span><span>Add a recurring item</span></summary>
+          <form id="plan-form">
+            <label class="plan-field-name">Name<input id="plan-name" type="text" maxlength="80" placeholder="e.g. Rent" required></label>
+            <label class="plan-field-type">Type<select id="plan-kind"><option>Bill</option><option>Subscription</option><option>Paycheck</option></select></label>
+            <label class="plan-field-amount">Amount (CAD)<input id="plan-amount" type="text" inputmode="decimal" maxlength="14" placeholder="0.00" required></label>
+            <label class="plan-field-date">First date<input id="plan-date" type="date" min="0001-01-01" max="9999-12-31" required></label>
+            <label class="plan-field-cadence">Repeats<select id="plan-cadence"><option>Monthly</option><option>Every 2 weeks</option></select></label>
+            <button type="submit" class="primary">Save recurring item</button>
+          </form>
+        </details>
+        <details id="plan-manage" hidden><summary>Manage schedules</summary>
+          <div id="plan-schedules"></div>
+        </details>
+        <details id="plan-recorded-help" class="plan-help" hidden>
+          <summary>Avoid counting twice</summary>
+          <p>Pick <strong>Already recorded</strong> if the item is already in your income or spending. A schedule doesn’t create transactions or pay bills.</p>
+        </details>
+        <p id="plan-status" class="feedback" role="status" aria-live="polite"></p>
+      </section>
+    </section>
+    <section data-page="statements" aria-label="Statements" hidden>
+      <div class="section-heading"><p class="muted">Review a credit card statement before it counts toward your month.</p></div>
+      <div class="panel tab-panel" id="statement-tools">
+        <div class="tool-body"><p class="muted">Choose a PDF from Files. The app tries to read the issuer and closing date. Check the preview against your statement before saving.</p>
+          <label class="file-label">Statement PDF<input type="file" id="pdf" accept="application/pdf,.pdf"></label>
+          <p id="selected-file" class="selected-file" hidden></p>
+          <details class="import-options"><summary>Issuer &amp; closing date</summary><div class="grid"><label>Card issuer<select id="issuer"><option value="auto">Detect automatically</option><option>RBC</option><option>Amex</option></select></label><label>Closing date <span class="optional">optional</span><input type="date" id="closing"></label></div></details>
+          <div class="button-group"><button id="retry-import" type="button" hidden>Read selected PDF</button><button id="demo" type="button" class="text-button">Try a fictional statement</button></div>
+          <div class="lookup-setting"><label><input id="online-lookup" type="checkbox" checked> Look up merchant names automatically</label><p class="muted">Sends only the business name to Wikidata when PondTally can isolate it. Statement details stay on this device.</p></div>
+          <p id="statement-status" class="feedback" role="status" aria-live="polite" tabindex="-1"></p>
+          <aside id="statement-backup-reminder" class="statement-backup-reminder" aria-labelledby="statement-backup-title" hidden>
+            <div><h3 id="statement-backup-title">Keep a copy of your data</h3><p class="muted">Your records live in this browser. An encrypted backup lets you restore them if you clear browser data or switch devices.</p></div>
+            <div class="statement-backup-actions"><a id="open-backup-reminder" href="#reports/create-backup">Create encrypted backup</a><button id="dismiss-backup-reminder" class="text-button" type="button">Dismiss</button></div>
+          </aside>
+          <div id="pending"></div>
+        </div>
+      </div>
+    </section>
+    <section data-page="transactions" aria-label="Transactions" hidden>
+      <div class="section-heading"><p class="muted">Filter, review, or split card activity. Ambiguous merchant matches stay visible under Unidentified merchants.</p></div>
+      <section class="panel ledger" aria-labelledby="ledger-title">
+        <div class="section-top review-heading">
+          <div><h3 id="ledger-title">Card activity</h3><p id="review" class="muted"></p></div>
+          <button id="only-review" type="button" aria-pressed="false">Needs review <span id="review-count">0</span></button>
+        </div>
+        <div class="review-controls">
+          <label class="review-search">Search transactions<input type="search" id="transaction-query" maxlength="120" placeholder="Merchant, date, or amount" autocomplete="off" spellcheck="false"></label>
+          <div class="review-selects">
+            <label>Issuer<select id="filter"><option value="">All issuers</option><option>RBC</option><option>Amex</option></select></label>
+            <label>Category<select id="category-filter"><option value="">All categories</option></select></label>
+            <label>Sort by<select id="transaction-sort"><option value="newest">Newest</option><option value="oldest">Oldest</option><option value="largest">Largest amount</option></select></label>
+          </div>
+        </div>
+        <div class="review-results">
+          <p id="review-results" role="status" aria-live="polite"></p>
+          <button id="reset-filters" type="button" class="text-button" hidden>Reset filters</button>
+        </div>
+        <button id="check-merchants" class="text-button" type="button" hidden>Check uncategorized merchants</button>
+        <p id="merchant-status" class="feedback" role="status" aria-live="polite"></p>
+        <p id="transactions-empty" class="muted" hidden></p>
+        <div id="transactions"></div>
+        <button id="more-transactions" type="button" hidden>Show more transactions</button>
+      </section>
+    </section>
+    <section data-page="insights" id="insights-page" aria-label="Insights" hidden>
+      <div id="insight-content"></div>
+      <p id="insight-feedback" class="feedback" role="status" aria-live="polite"></p>
+    </section>
+    <section data-page="reports" aria-label="Reports" hidden>
+      <div class="section-heading"><p class="muted">Take your monthly numbers with you.</p></div>
+      <div class="panel tab-panel" id="report-tools">
+        <div class="tool-body"><p class="muted">Download a month’s summary, spending by category, transactions, and manual expenses. Plans and split allocations get their own tabs when present. Excel is a report, not a backup.</p>
+          <details class="report-export">
+            <summary>Export Excel</summary>
+            <p class="muted" id="excel-password-note">Set a password to open this Excel file. Use 12 to 255 characters and keep it somewhere safe; PondTally won’t store it or be able to recover it.</p>
+            <form id="export-form" method="post" autocomplete="off" aria-describedby="excel-password-note">
+              <label>Excel file password<input id="excel-password" type="password" autocomplete="new-password" minlength="12" maxlength="255" required></label>
+              <label>Confirm Excel file password<input id="excel-password-repeat" type="password" autocomplete="new-password" minlength="12" maxlength="255" required></label>
+              <button id="export" type="submit" class="primary">Download password-protected Excel</button>
+            </form>
+          </details>
+          <button id="clear" type="button" class="text-button danger">Clear this month</button>
+        </div>
+      </div>
+      <section class="panel tab-panel backup-panel" aria-labelledby="vault-title">
+        <div class="tool-body">
+          <h2 id="vault-title">Device vault</h2>
+          <p id="vault-description" class="muted">Protect saved records in this browser with a passphrase. PondTally can’t recover it, so make a separate encrypted backup first.</p>
+          <details id="vault-setup"><summary>Set up device encryption</summary>
+            <form id="vault-setup-form" method="post">
+              <label>New device passphrase<input id="vault-new-password" type="password" autocomplete="new-password" minlength="12" maxlength="512" required></label>
+              <label>Confirm device passphrase<input id="vault-repeat-password" type="password" autocomplete="new-password" minlength="12" maxlength="512" required></label>
+              <button type="submit" class="primary">Encrypt saved records</button>
+            </form>
+          </details>
+          <button id="vault-lock" type="button" hidden>Lock PondTally</button>
+          <p id="vault-message" class="feedback" role="status" aria-live="polite"></p>
+        </div>
+      </section>
+      <section class="panel tab-panel backup-panel" aria-labelledby="backup-title">
+        <div class="tool-body">
+          <h2 id="backup-title" tabindex="-1">Encrypted backup</h2>
+          <p class="muted">Save all months, plans, Insights, and merchant settings before changing devices or clearing browser storage. The file never leaves this device unless you share it.</p>
+          <p class="muted">Moving from Safari to the iPhone Home Screen app? Create a backup in Safari, then restore it from this same section in the Home Screen app. Saved records don’t copy over automatically.</p>
+          <details id="backup-create-options"><summary>Create backup</summary>
+            <form id="backup-form">
+              <label>New backup passphrase<input id="backup-password" type="password" autocomplete="new-password" minlength="12" required></label>
+              <p class="muted">Use at least 12 characters. There’s no way to recover this passphrase.</p>
+              <button type="submit" class="primary">Download encrypted backup</button>
+            </form>
+          </details>
+          <details><summary>Restore backup</summary>
+            <form id="restore-form">
+              <label>Encrypted backup file<input id="restore-file" type="file" accept=".pondtally,.monthclose,application/octet-stream" required></label>
+              <p class="muted">Older .monthclose backups also work.</p>
+              <label>Backup passphrase<input id="restore-password" type="password" autocomplete="current-password" required></label>
+              <button type="submit">Review backup</button>
+            </form>
+            <div id="restore-review" hidden></div>
+          </details>
+          <p id="backup-status" class="feedback" role="status" aria-live="polite"></p>
+        </div>
+      </section>
+    </section>
+    <p id="status" class="feedback" role="status" aria-live="polite"></p>
+    <footer>Your statements are processed on this device. Excel exports contain your data. <button type="button" id="welcome-replay" class="text-button welcome-replay">Show welcome</button></footer>
+  </main>
+</body>
+</html>

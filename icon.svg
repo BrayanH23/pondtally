@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <title>PondTally</title>
+  <defs>
+    <linearGradient id="pond" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop stop-color="#174D3E"/>
+      <stop offset="1" stop-color="#0B2D25"/>
+    </linearGradient>
+    <linearGradient id="pad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop stop-color="#AEF1BC"/>
+      <stop offset="1" stop-color="#71D598"/>
+    </linearGradient>
+  </defs>
+  <rect width="192" height="192" rx="41" fill="url(#pond)"/>
+  <path d="M141 57C129 46 114 40 96 40C64 40 38 65 38 96C38 128 63 153 96 153C129 153 154 128 154 97C154 89 153 81 149 74L107 98Z" fill="url(#pad)"/>
+  <path d="M67 81v33m12-37v34m12-36v33m12-33v31M60 109l53-24" fill="none" stroke="#15513F" stroke-width="5.5" stroke-linecap="round"/>
+</svg>
