@@ -12,8 +12,8 @@
   <link rel="icon" href="./icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="./apple-touch-icon.png">
   <meta name="apple-mobile-web-app-title" content="PondTally">
-  <script type="module" crossorigin src="./assets/index-BvhQ4EXO.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DLaetUZC.css">
+  <script type="module" crossorigin src="./assets/index-bGErTGdB.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-C0eSV26-.css">
 </head>
 <body>
   <main id="welcome-view" class="welcome-view" hidden aria-labelledby="welcome-title">
@@ -120,33 +120,6 @@
         <div><dt>Net card spending</dt><dd id="spent">—</dd></div>
       </dl>
     </section>
-      <button class="pond-guide-open" id="pond-guide-open" type="button" aria-haspopup="dialog">
-        <span class="pond-guide-leaf" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" focusable="false"><path d="M40 19C37 12 29 8 21 10 11 12 5 19 6 27c1 9 12 14 23 10 11-3 16-11 13-17l-15 6Z" fill="currentColor"/><path d="M10 28c6-1 12-2 17-2m-6 1-5-8m11 7-4 7" stroke="#d7ecd5" stroke-width="1.3" stroke-linecap="round"/><path d="M38 8v7m-3.5-3.5h7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
-        <span class="pond-guide-open-copy"><strong>Ask PondTally</strong><small>Five quick questions about your month</small></span>
-        <svg class="pond-guide-chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m8 5 5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </button>
-      <dialog id="pond-guide" aria-labelledby="pond-guide-title">
-        <div class="pond-guide-sheet">
-          <header class="pond-guide-header">
-            <div class="pond-guide-stage" aria-hidden="true">
-              <span class="pond-guide-ripple"></span><span class="pond-guide-pad"></span>
-              <img class="pond-guide-frog" src="./noah-avatar.png" alt="" width="106" height="106">
-            </div>
-            <div class="pond-guide-intro">
-              <p class="pond-guide-period section-kicker"></p>
-              <h2 id="pond-guide-title" tabindex="-1">Let’s check the pond.</h2>
-              <p>Pick a question about this month.</p>
-            </div>
-            <button class="pond-guide-close" type="button" aria-label="Close Ask PondTally"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button>
-          </header>
-          <div class="pond-guide-content">
-            <div class="pond-guide-questions" aria-label="Five questions"></div>
-            <button class="pond-guide-back text-button" type="button" hidden>← All questions</button>
-            <section class="pond-guide-answer" aria-label="PondTally’s answer" hidden></section>
-            <p class="pond-guide-local"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="4.5" y="9" width="11" height="8" rx="1.7"/><path d="M7 9V6a3 3 0 0 1 6 0v3"/></svg>On this device only · works offline</p>
-          </div>
-        </div>
-      </dialog>
       <div class="insight-grid">
       <section class="panel spending" aria-labelledby="spending-title">
         <div class="panel-heading"><div><p class="section-kicker">REVIEW</p><h2 id="spending-title">Spending by category</h2></div><span class="panel-glyph" aria-hidden="true">◒</span></div><p id="insight" class="muted"></p><div id="categories"></div>
@@ -362,6 +335,42 @@
     </section>
     <p id="status" class="feedback" role="status" aria-live="polite"></p>
     <footer>Your statements are processed on this device. Excel exports contain your data. <button type="button" id="welcome-replay" class="text-button welcome-replay">Show welcome</button></footer>
+    <button class="pond-guide-open" id="pond-guide-open" type="button" aria-haspopup="dialog" aria-controls="pond-guide" aria-expanded="false" aria-label="Ask PondTally">
+      <svg class="pond-guide-leaf" viewBox="0 0 72 64" fill="none" focusable="false" aria-hidden="true">
+        <defs>
+          <linearGradient id="dock-pad-green" x1="11" y1="10" x2="53" y2="54" gradientUnits="userSpaceOnUse"><stop stop-color="#a2c990"/><stop offset=".48" stop-color="#77a96d"/><stop offset="1" stop-color="#53815c"/></linearGradient>
+          <linearGradient id="dock-pad-veins" x1="8" y1="18" x2="62" y2="53" gradientUnits="userSpaceOnUse"><stop stop-color="#e4f1d1"/><stop offset="1" stop-color="#bcd7ac" stop-opacity=".7"/></linearGradient>
+          <path id="dock-pad-shape" d="M57.5 22.3c-4.1-7.9-13.8-12.9-24.7-12.3-15.1.8-26.4 10.5-25.7 22.4.8 12.5 14.6 21 30 19.9 15.4-1.1 28.6-11 27.7-22.7-.2-2.6-1.1-4.8-2.5-6.8L40 30.2Z"/>
+        </defs>
+        <ellipse cx="36" cy="46.5" rx="31" ry="9.5" stroke="#75a57a" stroke-opacity=".26" stroke-width=".9"/>
+        <use href="#dock-pad-shape" y="2.5" fill="#355f43" stroke="#365e43" stroke-width="1.4"/>
+        <use href="#dock-pad-shape" fill="url(#dock-pad-green)" stroke="#426f4b" stroke-width="1.4" stroke-linejoin="round"/>
+        <path d="M40 30.2c-12.3.1-21 1.4-29.3 5.3M40 30.2c-9.1-4.9-16.8-7-24.6-6.5M40 30.2c-4-7-6-12-5.2-16.5M40 30.2c3.1 6.2 3.7 12.2 2.1 18.4M40 30.2c6.9 3.8 12.5 6.4 18.4 6.7M28 31.6c-3.6 4.5-5.4 8-6 12.8" stroke="url(#dock-pad-veins)" stroke-width="1.1" stroke-linecap="round"/>
+        <path d="M11.7 26.8C15.7 17.7 26 13 38 13.5" stroke="#edf6de" stroke-width="1.2" stroke-opacity=".55" stroke-linecap="round"/>
+      </svg>
+    </button>
+      <dialog id="pond-guide" aria-labelledby="pond-guide-title">
+        <div class="pond-guide-sheet">
+          <header class="pond-guide-header">
+            <div class="pond-guide-stage" aria-hidden="true">
+              <span class="pond-guide-ripple"></span><span class="pond-guide-pad"></span>
+              <span class="pond-guide-frog"><img src="./noah-avatar.png" alt="" width="106" height="106" decoding="async"></span>
+            </div>
+            <div class="pond-guide-intro">
+              <p class="pond-guide-period section-kicker"></p>
+              <h2 id="pond-guide-title" tabindex="-1">Let’s check the pond.</h2>
+              <p>Pick a question about this month.</p>
+            </div>
+            <button class="pond-guide-close" type="button" aria-label="Close Ask PondTally"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button>
+          </header>
+          <div class="pond-guide-content">
+            <div class="pond-guide-questions" aria-label="Five questions"></div>
+            <button class="pond-guide-back text-button" type="button" hidden>← All questions</button>
+            <section class="pond-guide-answer" aria-label="PondTally’s answer" hidden></section>
+            <p class="pond-guide-local"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="4.5" y="9" width="11" height="8" rx="1.7"/><path d="M7 9V6a3 3 0 0 1 6 0v3"/></svg>On this device only · works offline</p>
+          </div>
+        </div>
+      </dialog>
   </main>
 </body>
 </html>
