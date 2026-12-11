@@ -12,8 +12,8 @@
   <link rel="icon" href="./icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="./apple-touch-icon.png">
   <meta name="apple-mobile-web-app-title" content="PondTally">
-  <script type="module" crossorigin src="./assets/index-KVE7hGiX.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DcPjVjKq.css">
+  <script type="module" crossorigin src="./assets/index-D2_Lietu.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BiIBOJgy.css">
 </head>
 <body>
   <main id="welcome-view" class="welcome-view" hidden aria-labelledby="welcome-title">
@@ -349,28 +349,18 @@
         <path d="M11.7 26.8C15.7 17.7 26 13 38 13.5" stroke="#edf6de" stroke-width="1.2" stroke-opacity=".55" stroke-linecap="round"/>
       </svg>
     </button>
-      <dialog id="pond-guide" aria-labelledby="pond-guide-title">
-        <div class="pond-guide-sheet">
-          <header class="pond-guide-header">
-            <div class="pond-guide-stage" aria-hidden="true">
-              <span class="pond-guide-ripple"></span><span class="pond-guide-pad"></span>
-              <span class="pond-guide-frog"><img src="./noah-avatar.png" alt="" width="106" height="106" decoding="async"></span>
-            </div>
-            <div class="pond-guide-intro">
-              <p class="pond-guide-period section-kicker"></p>
-              <h2 id="pond-guide-title" tabindex="-1">Let’s check the pond.</h2>
-              <p>Pick a question about this month.</p>
-            </div>
-            <button class="pond-guide-close" type="button" aria-label="Close Ask PondTally"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button>
-          </header>
-          <div class="pond-guide-content">
-            <div class="pond-guide-questions" aria-label="Five questions"></div>
-            <button class="pond-guide-back text-button" type="button" hidden>← All questions</button>
-            <section class="pond-guide-answer" aria-label="PondTally’s answer" hidden></section>
-            <p class="pond-guide-local"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="4.5" y="9" width="11" height="8" rx="1.7"/><path d="M7 9V6a3 3 0 0 1 6 0v3"/></svg>On this device only · works offline</p>
-          </div>
+    <dialog id="pond-guide" aria-labelledby="pond-guide-title">
+      <div class="pond-guide-prompt">
+        <div class="pond-guide-perch" aria-hidden="true"><span></span><img src="./noah-avatar.png" alt="" width="80" height="80"></div>
+        <div class="pond-guide-speech">
+          <p class="pond-guide-period"></p>
+          <h2 id="pond-guide-title" tabindex="-1">What are we checking today?</h2>
         </div>
-      </dialog>
+        <button class="pond-guide-close" type="button" aria-label="Close Ask PondTally"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button>
+      </div>
+      <div class="pond-guide-questions" aria-label="Five questions"></div>
+      <p class="pond-guide-local"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="4.5" y="9" width="11" height="8" rx="1.7"/><path d="M7 9V6a3 3 0 0 1 6 0v3"/></svg>On-device · works offline</p>
+    </dialog>
   </main>
 </body>
 </html>
