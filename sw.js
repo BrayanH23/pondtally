@@ -1,7 +1,7 @@
 
-const root=self.registration.scope, prefix='month-close:'+root+':', key=prefix+"4901146ffa0efe";
+const root=self.registration.scope, prefix='month-close:'+root+':', key=prefix+"5114a5947d10ee";
 const base=new URL(root), index=new URL('index.html',base);
-const urls=["apple-touch-icon.png","assets/backup-DEb4rm01.js","assets/excel-encryption-BnZrlxYJ.js","assets/index-D0mk9Yeu.css","assets/index-DqG-C_nQ.js","assets/pdf-runtime-Rj70Kfhh.js","assets/pdf.worker.min-rsCePomN.mjs","assets/workbook-BAObJdzH.js","fictional-amex.pdf","fictional-rbc.pdf","icon-192.png","icon-512.png","icon-maskable-512.png","icon.svg","index.html","manifest.webmanifest","noah-avatar.png","sample-statement.pdf"].map(x=>new URL(x,base).href);
+const urls=["apple-touch-icon.png","assets/backup-CVFNx6yw.js","assets/excel-encryption-BV_NtufO.js","assets/index-BvhQ4EXO.js","assets/index-DLaetUZC.css","assets/pdf-runtime-Rj70Kfhh.js","assets/pdf.worker.min-rsCePomN.mjs","assets/workbook-Dn5XB2i_.js","fictional-amex.pdf","fictional-rbc.pdf","icon-192.png","icon-512.png","icon-maskable-512.png","icon.svg","index.html","manifest.webmanifest","noah-avatar.png","sample-statement.pdf"].map(x=>new URL(x,base).href);
 self.addEventListener('install', e=>e.waitUntil(caches.open(key).then(c=>c.addAll(urls))));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith(prefix)&&x!==key).map(x=>caches.delete(x)))).then(()=>clients.claim())));
 const cachedPage=()=>caches.open(key).then(c=>c.match(index.href)).catch(()=>undefined);
